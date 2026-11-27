@@ -21,7 +21,7 @@ Everything I ship is listed at [helderpereira.dev/apps](https://helderpereira.de
 
 ## Open source
 
-- [claude-skills](https://github.com/hplive/claude-skills): skills for Claude Code. `ig-human` humanizes text and detects AI-sounding writing. `html-video` makes vertical videos from HTML.
+- [claude-skills](https://github.com/hplive/claude-skills): skills for Claude Code.
 
 ## Elsewhere
 
